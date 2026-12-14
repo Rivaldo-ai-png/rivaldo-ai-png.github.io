@@ -11,3 +11,44 @@
 footer{padding:30px 6.2%;display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:8px}footer .wordmark{color:var(--paper);font-size:22px}.back-top{color:var(--gold)}
 @media(max-width:800px){.topbar{height:70px;padding:0 6%}nav{display:none;position:absolute;top:70px;left:0;right:0;background:#171915;padding:25px 6%;flex-direction:column;gap:22px;border-bottom:1px solid var(--line)}nav.open{display:flex}.top-contact{margin-left:auto;margin-right:22px}.menu-toggle{display:block}.hero{min-height:700px;padding:125px 7% 45px}.hero h1{font-size:clamp(76px,17vw,145px)}.hero-side-note{right:0;bottom:-65px}.hero-statement{font-size:17px}.hero-index{display:none}.section-grid{grid-template-columns:1fr;padding:95px 7%;gap:55px}.section-label{max-width:220px}.intro{min-height:unset}.intro-content h2,.section-head h2,.projects-content h2,.contact-content h2{font-size:clamp(48px,11vw,76px)}.intro-copy{grid-template-columns:1fr;gap:5px}.intro-stamp{right:7%;bottom:5%;width:105px;height:105px;opacity:.7}.work-section{padding:95px 7% 70px}.section-head{display:block}.section-head>p{margin-top:35px}.work-grid{grid-template-columns:1fr}.work-card{min-height:260px;padding:25px 0}.work-card+.work-card{border-left:0;border-top:1px solid var(--line);padding-left:0}.card-symbol{margin:18px 0 10px}.tools-line{display:block}.tools-line div{margin-top:15px;line-height:2.2}.projects{padding-top:95px}.projects-content h2{margin-bottom:45px}.thinking{padding:100px 7%}.thinking-quote{margin:60px 0;font-size:clamp(48px,11vw,80px)}.thinking-bottom{display:block}.thinking-bottom p{margin-top:20px}.giant-mark{font-size:280px;top:80px}.contact{padding-bottom:90px}footer{padding:25px 7%;flex-wrap:wrap;gap:20px}.footer-note{display:none}}
 @media(prefers-reduced-motion:no-preference){.hero h1{animation:rise .9s both}.hero-kicker{animation:rise .7s .15s both}@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}}
+/* Integrated contact details */
+.contact-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+  margin-top: 32px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(128, 128, 128, 0.25);
+}
+
+.contact-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.contact-label {
+  font-size: 0.65rem;
+  letter-spacing: 0.16em;
+  opacity: 0.6;
+  margin-bottom: 4px;
+}
+
+.contact-group a {
+  font-size: 0.82rem;
+  font-weight: 400;
+  text-decoration: none;
+  color: inherit;
+  opacity: 0.78;
+  transition: opacity 0.2s ease;
+}
+
+.contact-group a:hover {
+  opacity: 1;
+}
+
+@media (max-width: 600px) {
+  .contact-details {
+    gap: 24px;
+  }
+}
